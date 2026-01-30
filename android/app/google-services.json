@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "795438780694",
+    "project_id": "namao-13423",
+    "storage_bucket": "namao-13423.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:795438780694:android:76f88ba55392d984880037",
+        "android_client_info": {
+          "package_name": "com.namaomachine"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDi9HEASMNVFNwpTea9EZcfrsv0i8k1CKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
